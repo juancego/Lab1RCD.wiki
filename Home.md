@@ -58,7 +58,7 @@ Routers: Equipados con un puerto WIC-2T para la conexión serial.
 
 Laptops: Se les añadió un módulo WPC300N para permitir la conexión inalámbrica.
 
-![Modificación Laptop](Imagenes/ModificacionLaptop.jpg)
+![Modificación Laptop](/Imagenes/ModificacionLaptop.jpg)
 ![Modificación Router](/Imagenes/ModificacionRouter.jpg)
 
 ### Topologías de Red
